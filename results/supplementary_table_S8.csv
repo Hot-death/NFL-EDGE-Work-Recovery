@@ -1,0 +1,17 @@
+﻿Layer,Sample,n,ΔV odds ratio,95% interval,Interpretation
+Primary Bayesian,W1–5 development,"7,890",1.094,1.019–1.170,Primary ecological association
+Primary Bayesian,W6–8 seen players,"4,108",1.304,1.182–1.438,Temporal replication layer
+Clustered GLM sensitivity,W1–5,"7,890",1.088,1.011–1.170,Directionally concordant
+Clustered GLM sensitivity,W6–8 seen,"4,108",1.284,1.175–1.404,Directionally concordant
+Blocker-matchup adjusted,W1–5,"7,885",1.146,1.048–1.252,Association remained positive
+Blocker-matchup adjusted,W6–8 seen,"4,104",1.378,1.232–1.540,Association remained positive
+Tactical adjusted,W1–5,"7,885",1.149,1.054–1.253,Association remained positive
+Tactical adjusted,W6–8 seen,"4,104",1.398,1.251–1.562,Association remained positive
+Tactical + blocker,W1–5,"7,885",1.194,1.085–1.314,Combined contextual layer
+Tactical + blocker,W6–8 seen,"4,104",1.438,1.279–1.618,Combined contextual layer
+Past-only blocker quality adjusted,W1–5,"7,885",1.142,1.044–1.249,Pregame opponent-quality layer
+Past-only blocker quality adjusted,W6–8 seen,"4,104",1.373,1.229–1.533,Pregame opponent-quality layer
+Tactical + matchup + past quality,W1–5,"7,885",1.190,1.080–1.311,Rich measured-context layer
+Tactical + matchup + past quality,W6–8 seen,"4,104",1.432,1.274–1.609,Rich measured-context layer
+Rotation/work-bout adjusted,W1–5 all-game,"12,771",1.152,1.087–1.222,Secondary all-game chain
+Rotation/work-bout adjusted,W6–8 all-game,"6,528",1.264,1.156–1.382,Secondary replication chain

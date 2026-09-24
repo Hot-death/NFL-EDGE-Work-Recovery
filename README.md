@@ -1,79 +1,56 @@
 # NFL EDGE Work–Recovery
 
-Reproducibility repository for the study:
+Reproducibility and analysis-provenance repository for:
 
 **Repeated pass-rush performance in NFL EDGE defenders: recent kinematic history, inter-rush elapsed time, and cross-season replication**
 
 Authors: **Yijin Jiang, Ziyan Yan, and Lehai Lin**.
 
-## Study overview
+## Current release status
 
-This retrospective observational study uses publicly released National Football League (NFL) player-tracking and play-level datasets to examine repeated pass-rush performance in defensive ends and outside linebackers. The study evaluates whether recent pass-rush kinematic history, inter-rush elapsed time, and football context provide reproducible information about subsequent early-rush speed change, and whether early-rush speed change is associated with same-rush pressure.
+This repository is a **partial computational reproducibility archive**. It contains recovered source-reconstruction and QA scripts, frozen analysis configuration, the functional-history/FPCA builder, final non-restricted result tables, software-version records, and an explicit runbook.
 
-The analytical sequence uses 2021 data for development and locked temporal validation, followed by independent 2022 cross-season replication and secondary pooled analyses.
+It must **not** currently be described as complete raw-data-to-final-manuscript reproducibility. The canonical archive available for the public-release audit did not contain the exact final GAM-M2 execution/model object, the exact final hierarchical Bayesian M6 runner and complete prior hyperparameters, or a complete historical R package/session lock. Those items have not been reconstructed or inferred.
 
-## Repository purpose
+## Data
 
-This repository is intended to provide the non-restricted materials needed to reproduce the published analyses as closely as permitted by the source-data licenses. The public archive is designed to contain:
+Raw NFL Big Data Bowl, PFF, Kaggle, nflverse, or other third-party source files are not redistributed here. Obtain source data from the original providers and comply with their terms.
 
-- analysis and quality-assurance scripts;
-- configuration files and frozen analysis specifications;
-- non-restricted aggregate and figure-source tables;
-- software-environment records;
-- reconstruction and provenance documentation; and
-- SHA256 manifests for released artifacts.
+Primary sources include:
 
-Raw NFL/PFF source files and license-restricted row-level derivatives are **not redistributed**.
-
-## Data sources
-
-The source competition datasets must be obtained directly from their original providers and are subject to the applicable platform and data-use terms.
-
-- NFL Big Data Bowl 2023: https://www.kaggle.com/competitions/nfl-big-data-bowl-2023
-- NFL Big Data Bowl 2025: https://www.kaggle.com/competitions/nfl-big-data-bowl-2025
-- nflverse project and documentation: https://github.com/nflverse
-
-The 2021 analysis uses the Big Data Bowl 2023 release with additional nflverse-linked football context. The independent 2022 replication uses the Big Data Bowl 2025 release.
+- NFL Big Data Bowl 2023 (2021 season)
+- NFL Big Data Bowl 2025 (2022 season)
+- nflverse public datasets used for supplementary football context
 
 ## Primary outcome
 
-The study-specific early-rush speed-change construct is:
-
 `ΔV0–1s = median[s(0.8), s(0.9), s(1.0)] − median[s(0.0), s(0.1), s(0.2)]`
 
-where tracking speed is sampled at 10 Hz. Absolute speed-derived quantities reported by the study are converted to SI units using `1 yard = 0.9144 m`.
+Tracking is sampled at 10 Hz. Strict windows use no interpolation. Absolute speed-derived quantities reported in the manuscript are converted to SI units using `1 yard = 0.9144 m`.
 
-## Reproducibility boundaries
+## Repository contents
 
-The repository supports reproduction of the computational workflow, but it does not grant rights to redistribute the original NFL/PFF source datasets. Users must obtain the source files independently and comply with their original licenses and terms.
+- `code/` — recovered/vetted scripts plus public-release validation tools
+- `config/` — frozen model/configuration records
+- `results/` — final non-restricted main and supplementary tables plus claim registry
+- `environment/` — known software/runtime versions and limitations
+- `docs/` — runbook, data-access rules, and reproducibility-status statement
+- `derived_data/` — placeholder for reconstruction-safe derived aggregates only
 
-The analysis treats tracking-derived variables as external kinematic information. Inter-rush elapsed time is an observable temporal opportunity between efforts and is not interpreted as a direct measure of physiological recovery, fatigue, force, impulse, or metabolic load.
+## Reproducibility boundary
 
-## Repository structure
+The public archive can verify the frozen analysis specification, cohort/QC logic, selected preprocessing and FPCA implementation, and the numerical consistency of the released aggregate results. Exact end-to-end refitting of the final GAM and Bayesian models requires recovery of the missing canonical final runners/environment records described in `docs/REPRODUCIBILITY_STATUS.md`.
 
-```text
-.
-├── code/            # Vetted analysis and QA scripts
-├── config/          # Frozen configuration/specification files
-├── derived_data/    # Non-restricted aggregate or reconstruction-safe derivatives
-├── results/         # Non-restricted result and figure-source tables
-├── environment/     # Software versions and environment records
-├── docs/            # Data-access, provenance, and reproducibility notes
-├── CITATION.cff
-├── LICENSE
-└── README.md
-```
+Do not substitute newly written model code and describe it as the original executed analysis.
 
-## Software environment
+## Software
 
-Principal analyses used **R 4.5.3**. Bayesian sampling used **CmdStanR 0.9.0.9002** with **CmdStan 2.39.0**. The recorded Python environment included **Python 3.13.5**, **NumPy 2.3.5**, **pandas 2.2.3**, **scikit-learn 1.8.0**, and **XGBoost 3.1.3**.
-
-See `environment/README.md` for the current environment record.
+Known frozen records identify R 4.5.3, CmdStanR 0.9.0.9002, CmdStan 2.39.0, Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, and XGBoost 3.1.3. Later parity records additionally identify pyarrow 25.0.1 and interpret 0.7.8. These known versions are not a complete historical lockfile.
 
 ## Citation
 
-Citation metadata are provided in `CITATION.cff`. A DOI will be added after the first archival release is deposited with Zenodo.
+Citation metadata are provided in `CITATION.cff` from the initial repository batch. Add the archival DOI only after the repository is frozen and deposited.
 
 ## License
 
-Unless otherwise stated, original code in this repository is released under the MIT License. This license does **not** apply to third-party NFL, PFF, Kaggle, nflverse, or other externally sourced data, which remain governed by their respective terms.
+Original repository code may be released under the repository MIT License. Third-party data remain governed by their original licenses and terms.

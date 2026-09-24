@@ -1,0 +1,7 @@
+﻿Analysis layer,Season/time window,Pairs / events,Players,Games,Role
+2021 development,Weeks 1–5,"7,890 pairs",223,80,Model development and rolling-origin validation
+2021 locked temporal validation,Weeks 6–8,"4,196 pairs",199,42,One-time frozen temporal evaluation
+2021 final inferential refit,Weeks 1–8,"12,086 pairs",245,122,Primary Bayesian inter-rush elapsed-time inference
+2022 strict measurement reconstruction,Weeks 1–9,"23,439 / 23,466 valid rushes (99.88%)",—,—,Independent measurement/schema QA
+2022 primary repeated-rush replication,Weeks 1–9,"11,675 pairs",230,136,Independent cross-season replication
+2021+2022 pooled secondary synthesis,Harmonized,"23,761 pairs",315,258,Secondary synthesis after independent replication

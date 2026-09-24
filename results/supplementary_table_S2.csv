@@ -1,0 +1,9 @@
+﻿Block,Increment added,Representative variables / representation,Scientific purpose,Key control
+M0,Pre-rush play context,"Down, distance/field/game-state context, pre-rush alignment/context where frozen",Reference context baseline,No post-target or same-play outcome-like variables
+M1,Player / roster context,Static player descriptors and contemporaneous weekly roster context,Account for stable or slowly varying player context,No redundant post-outcome identity proxies
+M2,Recent scalar kinematics,"Exact lag1/lag2/lag3 ΔV, recent-three summary/valid count, prior observed-rush count",Short-horizon kinematic carryover,Exact event-chain lags; no skipping unavailable intermediate rushes
+M3,Inter-rush elapsed time,Wall-clock snap-to-snap elapsed opportunity,Incremental temporal information beyond recent kinematics,Observable temporal opportunity; not physiological recovery
+M4,Intervening defensive activity,Active defensive snap counts/density between observed rushes,Work-occurrence context beyond elapsed time,Not labeled complete mechanical workload
+M5,Between-game context,"Days since previous game, short-week context, previous-game defensive snaps, fixed lagged 7-/14-day snap history",Longer-timescale exposure context,Prior games only; current-game workload prohibited
+M6,Dynamic memory,Recency-weighted observed-rush and active-snap history,Flexible predictive memory beyond fixed lags/counts,"Timescales are predictive carryover parameters, not biological half-lives"
+M7,Functional trajectory history,Training-fold functional/FPCA representation of strict prior 0–1.5-s trajectory,Test trajectory-shape information beyond scalar/dynamic history,Basis and component number learned only inside training scope

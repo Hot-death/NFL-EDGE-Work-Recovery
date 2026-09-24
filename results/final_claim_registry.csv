@@ -1,0 +1,35 @@
+﻿claim_id,claim,value,unit_or_scale,source
+C01,2021 development M0 RMSE,0.7535,m/s,Main manuscript / Supplementary Table S4
+C02,2021 development M1 RMSE,0.6857,m/s,Main manuscript / Supplementary Table S4
+C03,2021 development M2 RMSE,0.6685,m/s,Main manuscript / Supplementary Table S4
+C04,2021 locked holdout GAM-M2 RMSE,0.6848,m/s,Main manuscript / Supplementary Table S5
+C05,2021 locked holdout GAM-M2 MAE,0.5433,m/s,Main manuscript / Supplementary Table S5
+C06,2021 locked holdout GAM-M2 OOS R2,0.2651,,Main manuscript / Supplementary Table S5
+C07,2021 locked holdout GAM-M2 calibration slope,1.0009,,Main manuscript / Supplementary Table S5
+C08,M7 minus M6 bootstrap median delta RMSE,+0.00062,m/s,Main manuscript
+C09,M7 minus M6 delta RMSE 95% CI low,-0.00049,m/s,Main manuscript
+C10,M7 minus M6 delta RMSE 95% CI high,+0.00170,m/s,Main manuscript
+C11,Final 2021 Bayesian elapsed-time P75-P25 contrast,+0.0472,m/s,Main manuscript
+C12,Final 2021 Bayesian 95% CrI low,+0.0263,m/s,Main manuscript
+C13,Final 2021 Bayesian 95% CrI high,+0.0684,m/s,Main manuscript
+C14,Final 2021 Bayesian Pr(contrast > 0),1.000,,Main manuscript
+C15,Split-half Pearson r,0.135,,Main manuscript / Supplementary Table S7
+C16,"Split-half ICC(3,1)",0.118,,Main manuscript / Supplementary Table S7
+C17,Split-half sign concordance,52.7,%,Main manuscript / Supplementary Table S7
+C18,2021 primary Bayesian pressure OR,1.094,OR per +1 within-player DeltaV SD,Main manuscript / Supplementary Table S8
+C19,2021 primary Bayesian pressure 95% CrI low,1.019,,Main manuscript / Supplementary Table S8
+C20,2021 primary Bayesian pressure 95% CrI high,1.170,,Main manuscript / Supplementary Table S8
+C21,2022 rolling M1 RMSE,0.8089,m/s,Main manuscript / Supplementary Table S12
+C22,2022 rolling M2 RMSE,0.8011,m/s,Main manuscript / Supplementary Table S12
+C23,2022 rolling M2-M1 bootstrap median delta RMSE,-0.00735,m/s,Main manuscript / Supplementary Table S12
+C24,Direct-transfer 2022 M1 RMSE,0.8769,m/s,Main manuscript / Supplementary Table S12
+C25,Direct-transfer 2022 M2 RMSE,0.8357,m/s,Main manuscript / Supplementary Table S12
+C26,Direct-transfer bootstrap median delta RMSE,-0.0402,m/s,Main manuscript / Supplementary Table S12
+C27,2022 W1-5 pressure OR,1.446,OR,Main manuscript / Supplementary Table S13
+C28,2022 W6-9 seen-player pressure OR,1.449,OR,Main manuscript / Supplementary Table S13
+C29,2021 harmonized elapsed-time contrast,+0.0275,m/s,Main manuscript / Supplementary Table S14
+C30,2022 harmonized elapsed-time contrast,+0.0137,m/s,Main manuscript / Supplementary Table S14
+C31,Pooled secondary elapsed-time contrast,+0.0202,m/s,Main manuscript / Supplementary Table S14
+C32,Pooled secondary pairs,23761,pairs,Main manuscript / Supplementary Table S1
+C33,Pooled secondary unique players,315,players,Main manuscript / Supplementary Table S1
+C34,Pooled secondary games,258,games,Main manuscript / Supplementary Table S1

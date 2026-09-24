@@ -1,0 +1,22 @@
+﻿Domain,Characteristic,Value
+2021 primary cohort,Observed EDGE pass rushes,"21,085"
+,Final same-game consecutive pairs after adjacency amendment,"19,529"
+,"Primary same-drive scalar-ready pairs, W1–8","12,086"
+,Development W1–5,"7,890 pairs / 223 players / 80 games"
+,Locked holdout W6–8,"4,196 pairs / 199 players / 42 games"
+,Genuinely unseen holdout players,22 players / 88 pairs
+2021 development player characteristics,DE / OLB,128 (57.4%) / 95 (42.6%)
+,"Height, cm",192.2 ± 3.9
+,"Body mass, kg",119.7 ± 9.0
+,"NFL experience, years",3.8 ± 3.1
+,Eligible pairs per player,28 [8–57]
+,Games per player,4 [2–5]
+2021 development event characteristics,"ΔV0–1s, m/s",2.612 ± 0.791
+,"Inter-rush elapsed time, s",64.1 [41.4–122.3]
+,"Intervening active defensive snaps, n",0 [0–1]
+,Strict previous 0–1.5-s trajectory support,"7,888 / 7,890 (99.97%)"
+2022 independent replication,Initial DE/OLB pass-rush player-plays,"23,466"
+,Strict ΔV-valid player-plays,"23,439 (99.88%)"
+,Primary repeated-rush pairs,"11,675 pairs / 230 players / 136 games"
+Two-season secondary synthesis,Pooled analytic sample,"23,761 pairs / 315 unique players / 258 games"
+,Players represented in both seasons,160
