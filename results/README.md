@@ -1,5 +1,5 @@
-# Results and figure-source tables
+# Public aggregate results
 
-This directory is reserved for non-restricted result tables and figure-source data used in the final report.
+`core_results.csv` contains non-restricted aggregate values reported in the final audited manuscript. It contains no player-level or proprietary row-level data.
 
-Files should contain only values that may be publicly redistributed. Source-to-output provenance should be documented, and released artifacts should be covered by the repository checksum manifest.
+These values are intended for result verification and repository indexing; they do not replace the source-data reconstruction workflow.

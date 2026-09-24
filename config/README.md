@@ -1,5 +1,5 @@
-# Configuration
+# Frozen configuration
 
-Place frozen machine-readable analysis specifications here, including temporal split definitions, feature-block definitions, model search spaces, seeds, unit conversions, and other configuration values needed by the released scripts.
+`NFL_EDGE_STAGE-2A_Frozen_Model_Config_20260920_v1.2.json` records the frozen Stage 2A model/feature specification used before locked holdout release.
 
-Do not include private paths, credentials, or source-data copies.
+The configuration is included for provenance. Historical gate-status fields describe the state at the time of freezing and should not be interpreted as the current project status.
