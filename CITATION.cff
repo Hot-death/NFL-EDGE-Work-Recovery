@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the repository and the associated article when available."
+title: "NFL EDGE Work–Recovery reproducibility repository"
+type: software
+authors:
+  - family-names: Jiang
+    given-names: Yijin
+    orcid: "https://orcid.org/0009-0001-4469-3326"
+  - family-names: Yan
+    given-names: Ziyan
+    orcid: "https://orcid.org/0009-0000-2047-8667"
+  - family-names: Lin
+    given-names: Lehai
+    orcid: "https://orcid.org/0000-0002-7447-5696"
+version: 1.0.0
+date-released: 2026-09-24
+repository-code: "https://github.com/Hot-death/NFL-EDGE-Work-Recovery"
+license: MIT
+keywords:
+  - American football
+  - player tracking
+  - pass rush
+  - repeated efforts
+  - sports analytics
+  - reproducibility
