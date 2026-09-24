@@ -6,9 +6,9 @@ Reproducibility and analysis-provenance repository for:
 
 Authors: **Yijin Jiang, Ziyan Yan, and Lehai Lin**.
 
-## Current release status
+## Release status
 
-This repository is a **partial computational reproducibility archive**. It contains recovered source-reconstruction and QA scripts, frozen analysis configuration, the functional-history/FPCA builder, final non-restricted result tables, software-version records, and an explicit runbook.
+**Version 1.0.0** is an **analysis-provenance and partial computational reproducibility archive**. It contains recovered source-reconstruction and QA scripts, frozen analysis configuration, the functional-history/FPCA builder, final non-restricted result tables, software-version records, and an explicit runbook.
 
 It must **not** currently be described as complete raw-data-to-final-manuscript reproducibility. The canonical archive available for the public-release audit did not contain the exact final GAM-M2 execution/model object, the exact final hierarchical Bayesian M6 runner and complete prior hyperparameters, or a complete historical R package/session lock. Those items have not been reconstructed or inferred.
 
@@ -49,7 +49,7 @@ Known frozen records identify R 4.5.3, CmdStanR 0.9.0.9002, CmdStan 2.39.0, Pyth
 
 ## Citation
 
-Citation metadata are provided in `CITATION.cff` from the initial repository batch. Add the archival DOI only after the repository is frozen and deposited.
+Citation metadata are provided in `CITATION.cff`. After the GitHub v1.0.0 release is archived in Zenodo, add the minted DOI to both the repository metadata and the manuscript data/code-availability statement.
 
 ## License
 
