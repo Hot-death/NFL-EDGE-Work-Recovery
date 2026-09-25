@@ -1,0 +1,7 @@
+# Historical Stage 2E imports recovered from source.
+# Versions are intentionally unpinned because the exact executed versions were not retained.
+numpy
+pandas
+scikit-learn
+pymc
+arviz-stats

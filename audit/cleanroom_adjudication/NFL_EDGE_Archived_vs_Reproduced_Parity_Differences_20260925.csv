@@ -1,0 +1,10 @@
+feature,field,reproduced,archived
+injury_source_record_present_strict_pre,match_n,6669.0,2387.0
+injury_source_record_present_strict_pre,mismatch_n,1221.0,5503.0
+injury_report_status,match_n,6669.0,1772.0
+injury_report_status,mismatch_n,1221.0,6118.0
+injury_practice_status,match_n,6669.0,1666.0
+injury_practice_status,mismatch_n,1221.0,6224.0
+m5_active_lambda8_state,max_abs_diff,1.7763568394002505e-15,1.3322676295501878e-15
+m5_active_lambda16_state,max_abs_diff,2.664535259100376e-15,1.7763568394002505e-15
+m5_active_lambda32_state,max_abs_diff,5.3290705182007506e-15,1.7763568394002505e-15

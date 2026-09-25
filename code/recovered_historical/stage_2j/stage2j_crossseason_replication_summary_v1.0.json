@@ -1,0 +1,54 @@
+{
+  "status": "PASS WITH PARTIAL RECOVERY REPLICATION",
+  "2022_tracking": {
+    "target_rushes": 23466,
+    "strict_valid": 23439,
+    "strict_valid_rate": 0.9988493991306571
+  },
+  "2022_primary_pairs": {
+    "n": 11675,
+    "players": 230,
+    "games": 136
+  },
+  "predictive_history": {
+    "2022_M1_RMSE": 0.8845958583040038,
+    "2022_M2_RMSE": 0.8761386144105076,
+    "2022_delta_RMSE_CI": {
+      "ci_low": -0.012538023474364154,
+      "median": -0.008041467028559346,
+      "ci_high": -0.0038545446172350826
+    },
+    "transfer_M1_RMSE": 0.9589699438747904,
+    "transfer_M2_RMSE": 0.913908525905344,
+    "transfer_delta_RMSE_CI": {
+      "ci_low": -0.05383220918602321,
+      "median": -0.044011885936580786,
+      "ci_high": -0.03525252393354474
+    }
+  },
+  "ecological_pressure": {
+    "2022_W1_5_OR": 1.446135,
+    "CI": [
+      1.306037,
+      1.601262
+    ],
+    "2022_W6_9_seen_OR": 1.449097,
+    "CI_seen": [
+      1.311097,
+      1.601623
+    ]
+  },
+  "recovery": {
+    "2022_IQR_contrast_mps": 0.013749,
+    "CI": [
+      -0.001793,
+      0.02929
+    ],
+    "p": 0.082936,
+    "pooled_season_interaction_p": 0.358995
+  },
+  "limitations": [
+    "2022 lacks an official drive identifier in the archived play table; a contiguous-possession drive proxy was used.",
+    "The original serialized 2021 GAM-M2 object was not present in the available package; predictive replication therefore uses a fixed harmonized Ridge+spline architecture with no 2022 tuning."
+  ]
+}

@@ -1,0 +1,16 @@
+Figure 3 v1.7 layout patch audit
+No statistical values or analytical inputs changed.
+
+Panel A:
+- zero-line y-range: 18–54 -> 34.5–54
+
+Panel C:
+- figure height: 106 -> 118 mm
+- title y: 75 -> 74.5
+- subtitle y: 81 -> 80.0
+- row y positions: 78/85/92 -> 87/94/101
+- axis y: 97 -> 106
+- zero-line y-range: 75–97 -> 84–106
+
+Reason:
+Prevent text occlusion/overlap at rendered manuscript scale.

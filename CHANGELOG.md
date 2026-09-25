@@ -1,13 +1,18 @@
 # Changelog
 
-## v1.0.0 — 2026-09-24
+## 1.0.0 — release candidate freeze
 
-First public archival release.
+- Corrected native-yard/s elapsed-time contrasts to publication-facing m/s values.
+- Corrected Supplementary Table S10 between-drive reset coefficients.
+- Reclassified final Stage 2E Bayesian execution provenance from CmdStanR/CmdStan to recovered Python/PyMC code.
+- Removed EBM/`interpret` from executed-analysis dependency claims.
+- Added recovered Stage 2B/2E/2J historical code and Stage 2D prespecification artifact.
+- Added clean-room reconstruction/design-manifest audit records and provenance map.
+- Added Figure 3 v1.7 source with unit and layout corrections.
+- Rewrote reproducibility and software-provenance documentation to distinguish recovered code, re-executed checks and frozen outputs.
 
-- Added audited public-safe analysis/provenance scripts.
-- Added frozen Stage 2A configuration records.
-- Added final main and supplementary aggregate tables.
-- Added final claim registry and release validator.
-- Added software/runtime documentation and data-access rules.
-- Added explicit disclosure of unrecovered canonical final GAM/Bayesian execution artifacts.
-- Removed cache files, local paths, restricted data, submission correspondence, and non-public workflow traces.
+## 2026-09-25 — RC3 release-sync hardening
+
+- Added explicit Zenodo `version` and `language` metadata.
+- Added the GitHub-to-Zenodo release workflow and metadata precedence note.
+- Refined final public-release gates without changing any scientific result or analytical input.

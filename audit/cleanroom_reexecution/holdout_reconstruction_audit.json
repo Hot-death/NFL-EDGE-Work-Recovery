@@ -1,0 +1,18 @@
+{
+  "rows": 4196,
+  "players": 199,
+  "games": 42,
+  "weeks": [
+    6,
+    7,
+    8
+  ],
+  "duplicate_keys": 0,
+  "m2_reconstruction_feature_mismatches": {
+    "years_exp": 0,
+    "roster_status": 0,
+    "height_inches": 0,
+    "weight_numeric": 0
+  },
+  "m2_reconstruction_core_parity_pass": true
+}

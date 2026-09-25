@@ -1,56 +1,59 @@
 # NFL EDGE Work–Recovery
 
-Reproducibility and analysis-provenance repository for:
+Analysis-provenance and partial computational reproducibility repository for:
 
 **Repeated pass-rush performance in NFL EDGE defenders: recent kinematic history, inter-rush elapsed time, and cross-season replication**
 
 Authors: **Yijin Jiang, Ziyan Yan, and Lehai Lin**.
 
-## Release status
+## Release scope
 
-**Version 1.0.0** is an **analysis-provenance and partial computational reproducibility archive**. It contains recovered source-reconstruction and QA scripts, frozen analysis configuration, the functional-history/FPCA builder, final non-restricted result tables, software-version records, and an explicit runbook.
+This repository preserves three explicitly separated evidence classes:
 
-It must **not** currently be described as complete raw-data-to-final-manuscript reproducibility. The canonical archive available for the public-release audit did not contain the exact final GAM-M2 execution/model object, the exact final hierarchical Bayesian M6 runner and complete prior hyperparameters, or a complete historical R package/session lock. Those items have not been reconstructed or inferred.
+1. **Recovered executable historical code** for major cohort, preprocessing, holdout-reconstruction, Bayesian and cross-season components.
+2. **Independently re-executed deterministic checks** from the 2026-09-25 clean-room audit.
+3. **Frozen publication-facing aggregate outputs** for components whose exact historical execution runner was not recovered.
 
-## Data
+It is therefore an **analysis-provenance and partial computational reproducibility archive**, not a claim of complete raw-data-to-final-manuscript reproduction. See `docs/REPRODUCIBILITY_STATUS.md` and `audit/PROVENANCE_MAP.csv`.
 
-Raw NFL Big Data Bowl, PFF, Kaggle, nflverse, or other third-party source files are not redistributed here. Obtain source data from the original providers and comply with their terms.
+## Important pre-release correction
 
-Primary sources include:
-
-- NFL Big Data Bowl 2023 (2021 season)
-- NFL Big Data Bowl 2025 (2022 season)
-- nflverse public datasets used for supplementary football context
+A provenance audit identified several speed-derived contrasts that remained on the native NFL tracking scale (yards/s) despite being labelled as m/s. Publication-facing values were deterministically converted with `1 yard = 0.9144 m`. The same audit recovered the canonical final Stage 2E Bayesian runner and established that it uses **Python/PyMC**, not CmdStanR/CmdStan. Details are in `docs/UNIT_AND_EXECUTION_AMENDMENT.md`.
 
 ## Primary outcome
 
 `ΔV0–1s = median[s(0.8), s(0.9), s(1.0)] − median[s(0.0), s(0.1), s(0.2)]`
 
-Tracking is sampled at 10 Hz. Strict windows use no interpolation. Absolute speed-derived quantities reported in the manuscript are converted to SI units using `1 yard = 0.9144 m`.
+Tracking is sampled at 10 Hz. Strict windows use no interpolation. Absolute speed-derived publication values are reported in SI units.
 
 ## Repository contents
 
-- `code/` — recovered/vetted scripts plus public-release validation tools
-- `config/` — frozen model/configuration records
-- `results/` — final non-restricted main and supplementary tables plus claim registry
-- `environment/` — known software/runtime versions and limitations
-- `docs/` — runbook, data-access rules, and reproducibility-status statement
-- `derived_data/` — placeholder for reconstruction-safe derived aggregates only
+- `code/` — public audit code, recovered historical execution code, and Figure 3 source.
+- `config/` — frozen configuration records.
+- `results/` — corrected publication-facing main/supplementary tables and claim registry.
+- `audit/` — canonical hashes, correction map, provenance map and clean-room audit outputs.
+- `docs/` — reproducibility boundary, data access, software provenance and runbook.
+- `environment/` — verification requirements and historical-software limitations.
+- `derived_data/` — redistribution boundary documentation only; restricted row-level derivatives are excluded.
 
-## Reproducibility boundary
+## Data
 
-The public archive can verify the frozen analysis specification, cohort/QC logic, selected preprocessing and FPCA implementation, and the numerical consistency of the released aggregate results. Exact end-to-end refitting of the final GAM and Bayesian models requires recovery of the missing canonical final runners/environment records described in `docs/REPRODUCIBILITY_STATUS.md`.
+Raw NFL Big Data Bowl, PFF, Kaggle, nflverse and related third-party data are not redistributed. Obtain source data from the original providers and comply with their terms.
 
-Do not substitute newly written model code and describe it as the original executed analysis.
+## Validation
 
-## Software
+Run:
 
-Known frozen records identify R 4.5.3, CmdStanR 0.9.0.9002, CmdStan 2.39.0, Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, and XGBoost 3.1.3. Later parity records additionally identify pyarrow 25.0.1 and interpret 0.7.8. These known versions are not a complete historical lockfile.
+```bash
+python code/validate_release.py
+```
 
-## Citation
+This checks the corrected publication-facing aggregate values and claim registry. It does not claim to refit every historical model.
 
-Citation metadata are provided in `CITATION.cff`. After the GitHub v1.0.0 release is archived in Zenodo, add the minted DOI to both the repository metadata and the manuscript data/code-availability statement.
+## Citation and Zenodo
+
+`CITATION.cff` and `.zenodo.json` are prepared for the public release. For Zenodo's GitHub integration, `.zenodo.json` is the authoritative metadata source when both files are present. The release date and Zenodo DOI should be added only after the GitHub release is formally created and archived.
 
 ## License
 
-Original repository code may be released under the repository MIT License. Third-party data remain governed by their original licenses and terms.
+Original repository code is provided under the MIT License. Third-party datasets remain governed by their original licenses and terms.

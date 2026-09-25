@@ -1,0 +1,64 @@
+NFL EDGE — CLEAN-ROOM RECONSTRUCTION GATE ADJUDICATION
+Date: 2026-09-25
+
+OVERALL STATUS
+PASS WITH DOCUMENTED LIMITATIONS
+
+INTEGRITY
+Uploaded ZIP SHA256 expected: 3F7B0B52D8D2B35A3D3F6403B45319F181094EF6350D3EFC92FB354F67279AC7
+Uploaded ZIP SHA256 actual:   3F7B0B52D8D2B35A3D3F6403B45319F181094EF6350D3EFC92FB354F67279AC7
+SHA256 match: True
+
+STAGE 2B HOLDOUT RECONSTRUCTION
+rows: 4196
+players: 199
+games: 42
+weeks: [6, 7, 8]
+duplicate keys: 0
+primary M2 reconstruction core parity: True
+
+ARCHIVED-vs-REPRODUCED PARITY TABLE
+42 features compared.
+36/42 rows are numerically identical.
+The six differences are:
+- 3 injury-status fields: match/mismatch counts differ.
+- 3 m5_active state fields: only max_abs_diff differs at floating-point epsilon scale (~1e-15).
+All m5_kin mismatch counts/patterns are identical to the archived canonical parity table.
+
+Interpretation:
+The injury differences do not affect the frozen primary Stage 2B M2 holdout test according to the
+archived Stage 2B closure summary, which explicitly states that injury sensitivity and full kinematic
+dynamic-memory reconstruction were not required for the primary M2 holdout test. The m5_active
+differences are machine-precision noise.
+
+STAGE 2E DETERMINISTIC DESIGN REPRODUCTION
+Pass: True
+Checks passed: 13/13
+n=12086; p=24; players=245; games=122
+weeks=[1, 2, 3, 4, 5, 6, 7, 8]
+feature names identical: True
+y_mean identical: True
+y_sd identical: True
+recovery mean/SD/P25/P75 identical: True
+
+CURRENT LIMITATIONS
+1. run_canonical_gam_support.py is still missing, so the exact historical Stage 2B M2 prediction runner
+   cannot be rerun end-to-end.
+2. Stage 2D primary ecological Bayesian execution runner remains unrecovered.
+3. Stage 2J predictive Ridge+spline runner remains unrecovered.
+4. Stage 2K pooled synthesis runner remains unrecovered.
+5. The exact historical PyMC version used by Stage 2E was not retained.
+6. The archived Stage 2E design manifest does not include a full design-matrix hash; therefore the
+   current deterministic gate establishes manifest-level parity, not byte-identical X-matrix parity.
+
+ADJUDICATION
+The recovered evidence is sufficient to describe Stage 2E final Bayesian refit/reliability as Python/PyMC
+and to retain the archived frozen Stage 2E posterior summaries as the authoritative historical results.
+A new modern-PyMC refit would be a secondary parity check, not the original execution record, and is not
+required to correct the manuscript's software provenance.
+
+For public release, repository documentation must say that the project provides a combination of:
+(a) recovered executable historical code,
+(b) independently re-executed deterministic reconstruction checks, and
+(c) frozen archived outputs for analyses whose exact original runner was not recovered.
+It must not claim full end-to-end reproducibility of every historical analysis.

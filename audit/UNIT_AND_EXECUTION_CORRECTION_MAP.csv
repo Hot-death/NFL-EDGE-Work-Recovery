@@ -1,0 +1,10 @@
+﻿Location,Item,Previous reporting,Corrected reporting,Reason
+Manuscript Abstract/Results/Table 2/Figure 3 source,Primary W1–W8 Bayesian contrast,"+0.0472 [0.0263, 0.0684] m/s","+0.0431 [0.0240, 0.0625] m/s",Native Big Data Bowl speed scale multiplied by 0.9144.
+Manuscript Results/Table 2/Supplement S14/Figure 3 source,2021 harmonized elapsed-time contrast,"+0.0275 [0.0128, 0.0423] m/s","+0.0252 [0.0117, 0.0387] m/s",Native speed-derived outcome multiplied by 0.9144.
+Manuscript Abstract/Results/Table 2/Supplement S14/Figure 3 source,2022 elapsed-time contrast,"+0.0137 [-0.0018, 0.0293] m/s","+0.0126 [-0.0016, 0.0268] m/s",Native speed-derived outcome multiplied by 0.9144.
+Manuscript Results/Table 2/Supplement S14/Figure 3 source,Pooled elapsed-time contrast,"+0.0202 [0.0098, 0.0307] m/s","+0.0185 [0.0090, 0.0281] m/s",Native speed-derived outcome multiplied by 0.9144.
+Supplement S10,"Between-drive reset, W1–5","-0.155 [-0.248, -0.062] m/s","-0.142 [-0.227, -0.057] m/s",This row had escaped the SI conversion applied to the other S10 rows.
+Supplement S10,"Between-drive reset, W6–8 seen","-0.146 [-0.261, -0.031] m/s","-0.134 [-0.239, -0.028] m/s",This row had escaped the SI conversion applied to the other S10 rows.
+Methods/Software,Bayesian execution engine,CmdStanR/CmdStan stated,Recovered canonical final Bayesian runner uses Python/PyMC,Exact PyMC version was not retained; do not invent one.
+Methods/Software,EBM/interpret,EBM and interpret 0.7.8 stated as executed,Removed from executed-analysis statement,No canonical executed EBM runner was recovered.
+Methods/Data availability,Repository DOI timing,DOI before submission,DOI after formal repository release,Repository release remains deferred until recovery/clean-room audit closes.

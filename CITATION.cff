@@ -13,11 +13,11 @@ authors:
     given-names: Lehai
     orcid: "https://orcid.org/0000-0002-7447-5696"
 version: 1.0.0
-date-released: 2026-09-24
 repository-code: "https://github.com/Hot-death/NFL-EDGE-Work-Recovery"
 license: MIT
 keywords:
   - American football
+  - NFL
   - player tracking
   - pass rush
   - repeated efforts

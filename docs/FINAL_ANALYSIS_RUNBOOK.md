@@ -1,22 +1,13 @@
-# Final analysis runbook
+# Public reproducibility runbook
 
-This runbook records the frozen analysis order. It is a provenance document, not a substitute for missing canonical model runners.
+This runbook distinguishes verification from historical refitting.
 
-1. Obtain authorized 2021 Big Data Bowl 2023 and linked public context sources.
-2. Verify source manifests and hashes.
-3. Reconstruct eligible EDGE pass-rush events and exact event-chain adjacency.
-4. Build strict 10-Hz scalar and 0–1.5-s functional trajectories; do not interpolate.
-5. Build repeated-rush pairs and strictly pre-target predictor blocks.
-6. Apply development-only preprocessing and rolling-origin folds: W1–2→W3, W1–3→W4, W1–4→W5.
-7. Evaluate cumulative M0–M7 information blocks. W6–W8 remains sealed during development.
-8. Freeze GAM-M2 as the predictive core and perform the one-time W6–W8 locked evaluation.
-9. Refit the unchanged hierarchical Student-t M6 inferential model to eligible W1–W8 observations.
-10. Evaluate player-specific elapsed-time slope reliability in separate W1–4 and W5–8 fits.
-11. After predictive freezing, evaluate the 2021 same-rush ΔV–pressure association and football-context robustness layers.
-12. Independently reconstruct 2022 Big Data Bowl 2025 data. Use the fixed harmonized Ridge+spline architecture without 2022 tuning.
-13. Close independent 2022 replication before any pooled 2021+2022 synthesis.
-14. Generate final figures/tables from frozen aggregate result tables and verify against `results/final_claim_registry.csv`.
-
-### Important limitation
-
-Steps 8–11 cannot presently be rerun exactly from this public archive because the canonical final GAM and Bayesian execution runners/model objects were not recovered. Their frozen numerical outputs are archived in `results/`.
+1. Obtain the original third-party datasets under their provider terms.
+2. Run the recovered gate/preprocessing scripts in chronological order to reconstruct the analysis-ready inputs.
+3. Use the Stage 2B input checker and holdout reconstruction scripts to verify the locked W6–W8 cohort. The clean-room target is 4,196 holdout pairs, 199 players, 22 unseen players, 88 unseen-player pairs, weeks 6–8 and zero duplicate keys.
+4. Do **not** claim exact historical Stage 2B locked-M2 refitting unless the missing `run_canonical_gam_support.py` helper is independently recovered and hash-audited.
+5. The recovered Stage 2E PyMC runner documents the final hierarchical Student-t model, priors and sampler settings. Its deterministic design manifest can be checked against the clean-room audit artifacts. A new PyMC refit is a parity exercise, not the original execution record, unless the exact historical environment is independently recovered.
+6. Stage 2J construction/ecological/harmonized scripts are preserved, but row-level provider-derived inputs are not redistributed.
+7. For Stage 2D primary ecological Bayes, Stage 2J predictive replication and Stage 2K pooled synthesis, use the released frozen aggregate outputs for manuscript verification; do not present a newly written replacement as historical code.
+8. Run `python code/validate_release.py` to verify corrected publication-facing aggregate tables and claim-registry values.
+9. Figure 3 can be regenerated from `code/figure_generation/figure3_v1.7/`.

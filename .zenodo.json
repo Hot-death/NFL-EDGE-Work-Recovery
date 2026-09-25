@@ -1,0 +1,36 @@
+{
+  "title": "NFL EDGE repeated-pass-rush analysis: provenance and partial computational reproducibility archive",
+  "upload_type": "software",
+  "description": "Public archive supporting the study \"Repeated pass-rush performance in NFL EDGE defenders: recent kinematic history, inter-rush elapsed time, and cross-season replication\". The archive separates recovered executable historical code, independently re-executed deterministic checks, and frozen aggregate outputs where exact historical runners were not recovered. The final Stage 2E Bayesian runner was recovered and uses Python/PyMC; the exact historical PyMC version was not retained. Raw third-party NFL/PFF data and row-level provider-derived analytical datasets are not redistributed. The release supports analysis provenance and partial computational reproducibility, not complete raw-data-to-final-manuscript reproduction.",
+  "creators": [
+    {
+      "name": "Jiang, Yijin",
+      "affiliation": "Beijing Sport University",
+      "orcid": "0009-0001-4469-3326"
+    },
+    {
+      "name": "Yan, Ziyan",
+      "affiliation": "Guangzhou Sport University",
+      "orcid": "0009-0000-2047-8667"
+    },
+    {
+      "name": "Lin, Lehai",
+      "affiliation": "Beijing Sport University",
+      "orcid": "0000-0002-7447-5696"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "American football",
+    "NFL",
+    "player tracking",
+    "pass rush",
+    "repeated efforts",
+    "sports analytics",
+    "computational reproducibility",
+    "analysis provenance"
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}

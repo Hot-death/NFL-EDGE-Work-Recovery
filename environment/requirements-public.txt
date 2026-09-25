@@ -1,5 +1,0 @@
-# Minimal Python environment for the public scripts in this batch
-numpy==2.3.5
-pandas==2.2.3
-pyarrow==25.0.1
-scikit-learn==1.8.0

@@ -1,6 +1,6 @@
-﻿Term,W1–5 coef (m/s),95% CI,W6–8 coef (m/s),95% CI
-Between-drive reset,-0.155,-0.248 to -0.062,-0.146,-0.261 to -0.031
+﻿Term,W1–5 coef (m/s),95% CI,W6–8 coef (m/s),95% CI.1
+Between-drive reset,-0.142,-0.227 to -0.057,-0.134,-0.239 to -0.028
 Same-drive 1–2 active snaps,-0.023,-0.071 to +0.024,-0.077,-0.128 to -0.027
 Same-drive ≥3 active snaps,-0.078,-0.176 to +0.020,-0.154,-0.264 to -0.044
-log inter-rush elapsed time (1 SD term),+0.068,+0.030 to +0.107,+0.050,+0.001 to +0.098
-Previous ΔV standardized term,+0.016,+0.000 to +0.032,-0.010,-0.024 to +0.003
+log inter-rush elapsed time (1 SD term),0.068,+0.030 to +0.107,0.05,+0.001 to +0.098
+Previous ΔV standardized term,0.016,+0.000 to +0.032,-0.01,-0.024 to +0.003

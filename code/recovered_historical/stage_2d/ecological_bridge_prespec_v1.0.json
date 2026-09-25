@@ -1,0 +1,23 @@
+{
+  "stage": "STAGE-2D-ECOLOGICAL-BRIDGE",
+  "version": "v1.0",
+  "date": "2026-09-21",
+  "status": "FROZEN BEFORE ASSOCIATION ESTIMATION",
+  "data": "2021 NFL Big Data Bowl 2023 PFF scouting outcomes joined to Gate 1F v1.2 current pass-rush observations",
+  "primary_ecological_outcome": "PFF any pressure = pff_hurry OR pff_hit OR pff_sack on the current target rush",
+  "secondary_descriptive_outcomes": ["pff_hurry", "pff_hit", "pff_sack"],
+  "rationale": "The 2021 BDB 2023 files do not contain getOffAsPassRusher, timeToPressureAsPassRusher, or causedPressure. The PFF hurry/hit/sack flags are the available official pass-rush performance outcomes and provide the closest ecological bridge to the prespecified pressure-performance concept.",
+  "primary_exposure": "current-rush target_delta_v_0_1s, decomposed into within-player deviation from the W1-5 player mean and between-player W1-5 mean",
+  "primary_estimand": "odds ratio for any pressure per +1 development-derived within-player SD of current-rush DeltaV0-1s",
+  "development_analysis": "W1-5 GEE logistic model clustered by player, with game fixed effects and pre-snap/context adjustment",
+  "temporal_replication": "W6-8 seen-player-only independent replication using W1-5 player means/scaling; same model specification; no tuning",
+  "adjustment_set": ["officialPosition", "context_down", "context_yardsToGo", "context_quarter", "defensive score differential", "context_defendersInBox", "game fixed effects"],
+  "secondary_translation": "marginal any-pressure probability contrast at within-player DeltaV P75 vs P25, using the frozen model and observed covariate distribution",
+  "boundaries": [
+    "No causal interpretation",
+    "No physiological fatigue interpretation",
+    "No substitution/rest threshold derivation",
+    "No ecological outcome used to redesign the previously frozen predictive architecture",
+    "Hurry/hit/sack component analyses are descriptive/sensitivity and do not replace the primary any-pressure outcome"
+  ]
+}

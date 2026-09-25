@@ -1,12 +1,7 @@
-# Data access and redistribution
+# Data access and redistribution boundary
 
-This repository does not redistribute raw NFL/PFF competition data or license-restricted row-level derivatives.
+Raw NFL Big Data Bowl, PFF, Kaggle, nflverse and other third-party source files are not redistributed in this repository. Row-level derivatives that would effectively reproduce restricted or provider-controlled source content are also excluded.
 
-Users should obtain source data from the original providers and comply with their terms. The public repository is limited to original code, configuration/provenance records, non-restricted aggregate results, and reconstruction guidance.
+The public archive therefore contains source code, configuration records, aggregate result tables, hashes, figure-generation inputs that are aggregate/non-restricted, and clean-room audit summaries.
 
-Do not commit:
-- raw Big Data Bowl tracking files;
-- raw PFF scouting files;
-- personally identifying or private files;
-- manuscript submission correspondence;
-- local filesystem paths, credentials, tokens, or environment secrets.
+Researchers seeking full refitting must obtain the underlying source datasets from the original providers under the applicable terms and recreate the expected input files described by the recovered code and runbook.

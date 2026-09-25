@@ -1,3 +1,3 @@
-# Final-archive code note
+# Final archive note
 
-`validate_release.py` checks the consistency of public aggregate outputs. It is not a replacement for the missing canonical final GAM/Bayesian runners. Recovered scientific scripts from earlier batches should remain unchanged.
+The public archive is intentionally partial at the execution layer. See `docs/REPRODUCIBILITY_STATUS.md` and `audit/PROVENANCE_MAP.csv` for the exact status of each analysis component.

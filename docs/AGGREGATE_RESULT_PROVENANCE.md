@@ -1,8 +1,7 @@
-# Aggregate-result provenance
+# Aggregate result provenance
 
-The CSV result tables in this batch were exported directly from the submission-ready files used for the 24 September 2026 repository audit.
+Files under `results/` are publication-facing, non-row-level exports aligned to the corrected manuscript. They are the authoritative public result layer for this release.
 
-- Manuscript.docx SHA256: `a7c5a784f0efe442d9b0c19d2dc71841b6dbe7ca9051b841658b556a6cdbcbe6`
-- Supplementary_Material.docx SHA256: `d54d7426daa8ac33bb6889700e700219faf76c9fbfca9a1229c6aca99f1615a3`
+Several historical stage outputs were created on the NFL tracking native speed scale (yards/s) despite field names that included `_mps`. Rather than redistribute ambiguous historical stage exports as publication-ready values, this repository preserves their source hashes/provenance and publishes corrected SI-facing aggregate tables. The deterministic amendment is documented in `docs/UNIT_AND_EXECUTION_AMENDMENT.md` and `audit/UNIT_AND_EXECUTION_CORRECTION_MAP.csv`.
 
-The manuscript and submission files are not included in this GitHub batch. The hashes are supplied only to identify the source version from which public aggregate tables were exported.
+Predictive RMSE/MAE values in the manuscript-facing tables were already SI-converted and were not converted again.

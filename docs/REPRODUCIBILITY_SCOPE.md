@@ -2,23 +2,16 @@
 
 This public release documents the executed analysis pathway while respecting third-party data-use restrictions.
 
-The final study includes development-only information-block comparisons, a locked 2021 temporal holdout, hierarchical Student-t inference, individual-slope reliability analyses, ecological pressure associations, independent 2022 replication, and pooled secondary synthesis.
+The study includes development-only information-block comparisons, a locked 2021 temporal holdout, hierarchical Student-t inference, individual-slope reliability analyses, ecological pressure associations, independent 2022 replication, and pooled secondary synthesis.
 
-## Supported by this release
+## Three evidence classes in this repository
 
-The archive preserves:
-- frozen configuration choices and temporal split rules;
-- leakage-control and cohort-reconstruction logic;
-- selected preprocessing and functional-history implementation;
-- known software/runtime versions;
-- aggregate manuscript and supplementary result tables;
-- claim-level numerical verification;
-- SHA256 manifests and release provenance.
+1. **Recovered executable historical code** — preserved under `code/` and `code/recovered_historical/`.
+2. **Independently re-executed deterministic checks** — preserved under `audit/cleanroom_reexecution/`.
+3. **Frozen aggregate outputs** — used where the exact historical runner was not recovered; publication-facing values are stored under `results/`.
 
-## Current boundary
+These classes are intentionally separated. A frozen aggregate output is not represented as an independently re-executed result.
 
-The exact canonical final GAM-M2 execution/model object and the exact final hierarchical Bayesian M6 execution runner were not recovered from the audited canonical archive. Therefore exact end-to-end refitting of every final manuscript estimate cannot currently be demonstrated from this public package alone.
+## Unit boundary
 
-No unverified model runner, nuisance coefficient vector, prior hyperparameter, or historical package version has been reconstructed or back-calculated.
-
-The appropriate release description is **analysis provenance and partial computational reproducibility**, not complete raw-data-to-final-manuscript reproducibility.
+NFL Big Data Bowl tracking speed is native yards per second. Absolute speed-derived manuscript quantities are reported in SI units using `1 yard = 0.9144 m`. A late audit identified several native-scale contrasts that had been labelled as m/s; the deterministic corrections are recorded in `audit/UNIT_AND_EXECUTION_CORRECTION_MAP.csv`. Predictive RMSE/MAE values already converted to SI were not converted again.

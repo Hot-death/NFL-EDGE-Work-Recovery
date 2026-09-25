@@ -1,7 +1,7 @@
 ﻿Specification,P75−P25 contrast (m/s),95% interval (m/s),Pr(>0),R-hat,Divergences
 M3 Student-t,0.0343,0.0127 to 0.0555,0.9995,1.0021,0
-M4 Student-t,0.0440,0.0206 to 0.0680,1.000,1.0033,0
-M5 Student-t,0.0450,0.0216 to 0.0702,1.000,1.0037,0
-M6 Student-t,0.0441,0.0199 to 0.0673,1.000,1.0015,0
-M6 Normal sensitivity,0.0493,0.0238 to 0.0733,1.000,1.0021,—
-Final W1–W8 M6 Student-t refit,0.0472,+0.0263 to +0.0684,1.000,≈1.000,0
+M4 Student-t,0.044,0.0206 to 0.0680,1.0,1.0033,0
+M5 Student-t,0.045,0.0216 to 0.0702,1.0,1.0037,0
+M6 Student-t,0.0441,0.0199 to 0.0673,1.0,1.0015,0
+M6 Normal sensitivity,0.0493,0.0238 to 0.0733,1.0,1.0021,—
+Final W1–W8 M6 Student-t refit,0.0431,+0.0240 to +0.0625,1.0,≈1.000,0

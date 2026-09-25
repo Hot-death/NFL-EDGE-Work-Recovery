@@ -1,4 +1,4 @@
-analysis_layer,metric,unit,estimate,interval_low,interval_high,note
+﻿analysis_layer,metric,unit,estimate,interval_low,interval_high,note
 development_2021,M0_RMSE,m/s,0.7535,,,Context-only development RMSE
 development_2021,M1_RMSE,m/s,0.6857,,,Player/context block
 development_2021,M2_RMSE,m/s,0.6685,,,Recent scalar kinematic history added
@@ -6,7 +6,7 @@ locked_validation_2021,GAM_M2_RMSE,m/s,0.6848,,,Frozen Weeks 6-8 validation
 locked_validation_2021,GAM_M2_MAE,m/s,0.5433,,,Frozen Weeks 6-8 validation
 locked_validation_2021,GAM_M2_OOS_R2,unitless,0.2651,,,Frozen Weeks 6-8 validation
 locked_validation_2021,GAM_M2_calibration_slope,unitless,1.0009,,,Frozen Weeks 6-8 validation
-bayesian_2021,elapsed_time_P75_minus_P25,m/s,0.0472,0.0263,0.0684,95% credible interval; full 2021 refit
+bayesian_2021,elapsed_time_P75_minus_P25,m/s,0.0431,0.0240,0.0625,95% credible interval; full 2021 refit
 reliability_2021,player_slope_split_half_r,unitless,0.135,,,93 players with >=20 observations per half
 reliability_2021,player_slope_ICC_3_1,unitless,0.118,,,93 players with >=20 observations per half
 cross_season_2022,M1_RMSE,m/s,0.8089,,,Rolling-origin harmonized architecture
@@ -15,12 +15,12 @@ cross_season_2022,M2_minus_M1_delta_RMSE_median,m/s,-0.00735,-0.01146,-0.00353,P
 cross_season_2021_to_2022,M1_RMSE,m/s,0.8769,,,Train 2021 W1-5; predict 2022 without refit
 cross_season_2021_to_2022,M2_RMSE,m/s,0.8357,,,Train 2021 W1-5; predict 2022 without refit
 cross_season_2021_to_2022,M2_minus_M1_delta_RMSE_median,m/s,-0.0402,-0.0492,-0.0322,Player-bootstrap 95% CI
-harmonized_2021,elapsed_time_P75_minus_P25,m/s,0.0275,0.0128,0.0423,95% confidence interval
-harmonized_2022,elapsed_time_P75_minus_P25,m/s,0.0137,-0.0018,0.0293,95% confidence interval; p=0.083
-pooled_2021_2022,elapsed_time_P75_minus_P25,m/s,0.0202,0.0098,0.0307,95% confidence interval
-pressure_2021_dev,odds_ratio_per_1_within_player_SD_DeltaV,OR,1.094,1.019,1.170,95% credible interval
+harmonized_2021,elapsed_time_P75_minus_P25,m/s,0.0252,0.0117,0.0387,95% confidence interval
+harmonized_2022,elapsed_time_P75_minus_P25,m/s,0.0126,-0.0016,0.0268,95% confidence interval; p=0.083
+pooled_2021_2022,elapsed_time_P75_minus_P25,m/s,0.0185,0.0090,0.0281,95% confidence interval
+pressure_2021_dev,odds_ratio_per_1_within_player_SD_DeltaV,OR,1.094,1.019,1.17,95% credible interval
 pressure_2021_seen_holdout,odds_ratio_per_1_within_player_SD_DeltaV,OR,1.304,1.182,1.438,95% credible interval
 pressure_2022_dev,odds_ratio_per_1_within_development_SD_DeltaV,OR,1.446,1.306,1.601,95% confidence interval
 pressure_2022_seen,odds_ratio_per_1_within_development_SD_DeltaV,OR,1.449,1.311,1.602,95% confidence interval
 pressure_pooled,common_effect_odds_ratio,OR,1.284,1.223,1.348,95% confidence interval
-functional_history,M7_minus_M6_delta_RMSE,m/s,0.00062,-0.00049,0.00170,Player-bootstrap 95% CI
+functional_history,M7_minus_M6_delta_RMSE,m/s,0.00062,-0.00049,0.0017,Player-bootstrap 95% CI

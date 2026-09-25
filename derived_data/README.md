@@ -1,3 +1,3 @@
 # Derived data
 
-Only reconstruction-safe, non-restricted derived aggregates should be placed here. No raw NFL/PFF data or license-restricted row-level derivatives are included in this batch.
+No row-level derivative tables are redistributed in this public release because they may reproduce or encode provider-controlled third-party source data. Aggregate, non-row-level audit and result tables are stored under `results/` and `audit/`.

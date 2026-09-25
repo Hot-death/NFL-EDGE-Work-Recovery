@@ -1,0 +1,21 @@
+NFL EDGE Stage 2J - harmonized predictive-block replication protocol
+Version v1.0 | Frozen after execution for reproducibility.
+
+No 2022 hyperparameter tuning.
+Model family: Ridge alpha=100.
+Numeric preprocessing: train-scope median imputation -> cubic spline (n_knots=4, degree=3, no bias) -> standardization.
+Categorical preprocessing: train-scope most-frequent imputation -> one-hot; unseen categories ignored.
+
+M0: quarter, down, offenseFormation, yardsToGo, absoluteYardlineNumber, game-clock seconds.
+M1: M0 + player identity + officialPosition + height + weight.
+M2: M1 + previous ΔV0-1s + prev2 ΔV + prev3 ΔV + recent3 mean ΔV + recent3 valid count + prior observed-rush count.
+
+Rolling origin:
+2021 W1-2 -> W3 through W1-7 -> W8.
+2022 W1-2 -> W3 through W1-8 -> W9.
+Direct transfer:
+fit 2021 W1-W5 once and predict all 2022 W1-W9 without refitting.
+Uncertainty:
+paired player bootstrap B=2000, seed=20260921.
+
+This is a harmonized architecture replication, not serialized transfer of the original 2021 frozen GAM object.

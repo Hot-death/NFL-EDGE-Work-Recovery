@@ -1,19 +1,7 @@
-# Software environment
+# Environment records
 
-Recorded core versions from the final analysis:
+This directory intentionally separates known verification/runtime records from unsupported historical assumptions.
 
-## R / Bayesian stack
-
-- R: 4.5.3
-- CmdStanR: 0.9.0.9002
-- CmdStan: 2.39.0
-
-## Python stack
-
-- Python: 3.13.5
-- NumPy: 2.3.5
-- pandas: 2.2.3
-- scikit-learn: 1.8.0
-- XGBoost: 3.1.3
-
-A final archival release should add the complete package/session snapshot generated from the execution environment when available. Versions should not be inferred from unrelated local installations.
+- `HISTORICAL_SOFTWARE_PROVENANCE.md` describes what is and is not known about the executed software stack.
+- `requirements-validation.txt` is a convenience list for the deterministic public validation utilities; it is not a historical lockfile.
+- The exact PyMC version used for the recovered Stage 2E historical MCMC execution was not retained.

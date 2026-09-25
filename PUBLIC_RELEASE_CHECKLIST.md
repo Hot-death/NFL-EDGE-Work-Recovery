@@ -1,18 +1,17 @@
-# Public v1.0.0 release checklist
+# Public release checklist
 
-- [x] Raw NFL/PFF and other restricted source data excluded.
-- [x] Submission manuscript and correspondence excluded.
-- [x] Local paths, credentials, tokens, and Python cache files excluded.
-- [x] Latest recovered frozen config promoted; prior config retained as provenance.
-- [x] Final main tables and Supplementary Tables S1–S14 exported as CSV.
-- [x] Final claim registry added.
-- [x] Aggregate-table validation checks S4/S5/S7/S8/S12/S13/S14 directly.
-- [x] Known software/runtime versions documented without inventing missing historical packages.
-- [x] Missing canonical final GAM/Bayesian execution artifacts explicitly disclosed.
-- [x] CITATION.cff validated as YAML.
-- [x] Zenodo metadata template prepared.
-- [x] Release notes and changelog prepared.
-- [ ] Confirm remote GitHub repository matches this package.
-- [ ] Create GitHub tag/release `v1.0.0`.
-- [ ] Connect Zenodo to GitHub and archive release.
-- [ ] Insert minted DOI into README/CITATION/manuscript availability statement.
+- [x] Publication-facing result tables corrected for the final SI-unit audit.
+- [x] Final Stage 2E Bayesian execution engine corrected to Python/PyMC.
+- [x] EBM/`interpret` removed from executed-analysis dependency claims.
+- [x] Canonical Stage 2B/2D/2E/2J/2K archive hashes recorded.
+- [x] Recovered historical code separated from post-freeze validation code.
+- [x] Clean-room Stage 2B reconstruction and Stage 2E design-manifest checks documented.
+- [x] Third-party raw/row-level data excluded.
+- [x] Cache files and `__pycache__` excluded.
+- [x] Figure 3 v1.7 corrected R source included.
+- [x] `python code/validate_release.py` passes.
+- [ ] Remote GitHub tree synchronized to this frozen package.
+- [ ] Zenodo GitHub integration enabled for `Hot-death/NFL-EDGE-Work-Recovery` before publishing the GitHub release.
+- [ ] GitHub v1.0.0 release created from the verified default-branch commit.
+- [ ] Zenodo archive successfully ingested and DOI verified.
+- [ ] DOI recorded in the live repository and manuscript Data Availability statement after release.
