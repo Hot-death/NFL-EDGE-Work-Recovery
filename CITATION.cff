@@ -1,26 +1,28 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite this release and the associated article when available."
-title: "NFL EDGE repeated-pass-rush analysis: provenance and partial computational reproducibility archive"
+message: "If you use this software, please cite this archive and the associated article when available."
+title: "Pass-rush exposure, early-rush kinematics and temporal consistency of individual associations in NFL defenders: a two-season tracking study: computational reproducibility archive"
 type: software
 authors:
-  - family-names: Jiang
-    given-names: Yijin
+  - family-names: "Jiang"
+    given-names: "Yijin"
     orcid: "https://orcid.org/0009-0001-4469-3326"
-  - family-names: Yan
-    given-names: Ziyan
+    affiliation: "Beijing Sport University"
+  - family-names: "Yan"
+    given-names: "Ziyan"
     orcid: "https://orcid.org/0009-0000-2047-8667"
-  - family-names: Lin
-    given-names: Lehai
+    affiliation: "Guangzhou Sport University"
+  - family-names: "Lin"
+    given-names: "Lehai"
     orcid: "https://orcid.org/0000-0002-7447-5696"
-version: 1.0.0
+    affiliation: "Beijing Sport University"
+version: 1.1.0
 repository-code: "https://github.com/Hot-death/NFL-EDGE-Work-Recovery"
 license: MIT
 keywords:
-  - American football
-  - NFL
-  - player tracking
-  - pass rush
-  - repeated efforts
-  - sports analytics
-  - computational reproducibility
-  - analysis provenance
+  - "American football"
+  - "NFL"
+  - "player tracking"
+  - "pass rush"
+  - "sports analytics"
+  - "temporal consistency"
+  - "computational reproducibility"

@@ -1,59 +1,48 @@
-# NFL EDGE Work–Recovery
+# Pass-rush exposure, early-rush kinematics and temporal consistency of individual associations in NFL defenders: a two-season tracking study
 
-Analysis-provenance and partial computational reproducibility repository for:
+Version: 1.1.0
 
-**Repeated pass-rush performance in NFL EDGE defenders: recent kinematic history, inter-rush elapsed time, and cross-season replication**
+## Research scope
 
-Authors: **Yijin Jiang, Ziyan Yan, and Lehai Lin**.
-
-## Release scope
-
-This repository preserves three explicitly separated evidence classes:
-
-1. **Recovered executable historical code** for major cohort, preprocessing, holdout-reconstruction, Bayesian and cross-season components.
-2. **Independently re-executed deterministic checks** from the 2026-09-25 clean-room audit.
-3. **Frozen publication-facing aggregate outputs** for components whose exact historical execution runner was not recovered.
-
-It is therefore an **analysis-provenance and partial computational reproducibility archive**, not a claim of complete raw-data-to-final-manuscript reproduction. See `docs/REPRODUCIBILITY_STATUS.md` and `audit/PROVENANCE_MAP.csv`.
-
-## Important pre-release correction
-
-A provenance audit identified several speed-derived contrasts that remained on the native NFL tracking scale (yards/s) despite being labelled as m/s. Publication-facing values were deterministically converted with `1 yard = 0.9144 m`. The same audit recovered the canonical final Stage 2E Bayesian runner and established that it uses **Python/PyMC**, not CmdStanR/CmdStan. Details are in `docs/UNIT_AND_EXECUTION_AMENDMENT.md`.
-
-## Primary outcome
-
-`ΔV0–1s = median[s(0.8), s(0.9), s(1.0)] − median[s(0.0), s(0.1), s(0.2)]`
-
-Tracking is sampled at 10 Hz. Strict windows use no interpolation. Absolute speed-derived publication values are reported in SI units.
+Retrospective secondary analysis of NFL tracking and competition records from 2021 (Weeks 1–8) and 2022 (Weeks 1–9). The primary analysis comprises 25,791 within-drive pairs. Early-rush speed change is the difference between median speeds at 0.8–1.0 and 0–0.2 s after the snap; native yards/s are converted to m/s by multiplying by 0.9144. Inter-rush elapsed time denotes snap-to-snap elapsed time, not passive recovery.
 
 ## Repository contents
 
-- `code/` — public audit code, recovered historical execution code, and Figure 3 source.
-- `config/` — frozen configuration records.
-- `results/` — corrected publication-facing main/supplementary tables and claim registry.
-- `audit/` — canonical hashes, correction map, provenance map and clean-room audit outputs.
-- `docs/` — reproducibility boundary, data access, software provenance and runbook.
-- `environment/` — verification requirements and historical-software limitations.
-- `derived_data/` — redistribution boundary documentation only; restricted row-level derivatives are excluded.
+- `analysis/`: recovered Python analysis implementations (cohort preparation, prediction, associations, sensitivity analyses, Bayesian models and temporal consistency). Module names and command-line path defaults are adapted for distribution; scientific computations are retained. Some original input archive identifiers are retained for compatibility and hash verification. These programs require separately obtained analysis inputs and are not a self-contained raw-to-results pipeline.
+- `figures/reproduce_figures.R`: native R plotting code for the four article figures; reads the archived inputs, verifies their SHA-256 values and checks panel statistics against reference tables. It exports vector PDF, 1200-dpi TIFF, PNG, panel data and numeric verification records. It does not refit models.
+- `results/figure_data/`: 14 aggregate reference tables for figures and main results.
+- `results/supplementary_tables.zip`: 138 supplementary statistical CSV tables, including model estimates, convergence diagnostics and sensitivity results. Extract this archive into `results/` to recover the `results/supplementary_tables/` directory. The corresponding tables are also available in the full Zenodo archive. This packaging does not modify the statistical results or the figure reproduction code.
+- `metadata/`: scientific input hashes, analysis-code provenance and the observed Python dependency versions. The recorded Python environment is not a complete cross-platform installation lock file.
 
-## Data
+## Data sources and access
 
-Raw NFL Big Data Bowl, PFF, Kaggle, nflverse and related third-party data are not redistributed. Obtain source data from the original providers and comply with their terms.
+- NFL Big Data Bowl 2023 (2021 tracking and scouting data): https://www.kaggle.com/competitions/nfl-big-data-bowl-2023
+- NFL Big Data Bowl 2025 (2022 tracking and competition data): https://www.kaggle.com/competitions/nfl-big-data-bowl-2025
+- nflverse (auxiliary game, play and workload records): https://nflverse.nflverse.com/
 
-## Validation
+Access and use remain subject to the respective source terms. This distribution does not contain original tracking files, player-level predictions, individual random-slope files, or full posterior draws. The input names and SHA-256 values in `metadata/figure_input_sha256.csv` identify the archived files used for figure reconstruction; the inputs must be obtained separately under appropriate access conditions. The files cannot be reconstructed solely from aggregate tables. Full historical raw-to-intermediate reconstruction is not established by the archived analysis code alone.
 
-Run:
+## Figure reproduction
 
-```bash
-python code/validate_release.py
+In R or RStudio, set the three paths to the repository, a directory containing the archived inputs, and a new writable output directory. The archived filenames and directory hierarchy must match `metadata/figure_input_sha256.csv`.
+
+```r
+Sys.setenv(NFL_REPOSITORY_DIR = "/path/to/repository",
+           NFL_INPUT_DIR = "/path/to/analysis_inputs",
+           NFL_OUTPUT_DIR = "/path/to/new_figure_output")
+source(file.path(Sys.getenv("NFL_REPOSITORY_DIR"), "figures", "reproduce_figures.R"), encoding = "UTF-8")
 ```
 
-This checks the corrected publication-facing aggregate values and claim registry. It does not claim to refit every historical model.
+Figure reproduction was verified in R 4.5.3 on Windows x64 using separately retained archived inputs. The four TIFF outputs matched the archived article figures byte for byte. Base R with Cairo graphics is required. SHA-256 uses an installed `digest` or `openssl` package, or Windows `certutil` if neither is installed. Individual scatter coordinates and event-level ECDF coordinates generated locally are not included in this distribution. See `figures/figure_legends.txt` for the definitions and uncertainty intervals.
 
-## Citation and Zenodo
+## Analysis programs
 
-`CITATION.cff` and `.zenodo.json` are prepared for the public release. For Zenodo's GitHub integration, `.zenodo.json` is the authoritative metadata source when both files are present. The release date and Zenodo DOI should be added only after the GitHub release is formally created and archived.
+Each Python entry point accepts `--help`. The analysis scripts require the original intermediate data archives with the identifiers specified in the code, including their original manifests. Provide a separate writable analysis directory to avoid overwriting archived results. The statistical approach and limitations are described in the article and supplementary information. The archived programs may generate participant-level outputs; these must not be publicly redistributed without appropriate permissions. The recorded versions in `metadata/observed_python_environment.csv` describe the observed Bayesian environment; other analysis dependencies (e.g. statsmodels) may be required. No end-to-end execution guarantee is made for the distributed programs.
 
-## License
+## Ethics
 
-Original repository code is provided under the MIT License. Third-party datasets remain governed by their original licenses and terms.
+The Sports Science Experiment Ethics Committee of Beijing Sport University determined that an ethics application was not required for this secondary analysis. No participants were recruited or contacted, and no new measurements or interventions were conducted.
+
+## Reuse and citation
+
+Cite the associated article and the underlying data sources. Third-party data remain governed by their respective terms; this repository grants no rights to redistribute those data. The MIT License in `LICENSE` applies to original repository software only; it does not license third-party datasets or other externally sourced material. See `CITATION.cff` for software citation metadata.
